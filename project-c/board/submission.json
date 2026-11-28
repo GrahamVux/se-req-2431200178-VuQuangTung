@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:06:06.276Z",
+  "savedAt": "2026-11-28T07:10:06.871Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "Interview with Chef: \"I need to be able to mark an item as Sold Out instantly. Yesterday, people kept ordering the vegan wrap for 10 minutes after we ran out. It was a nightmare.\". EXPLANATION: We need a specific time of \"instantly\" (1 second, 2 seconds or 5 seconds). It is not clear whether the process applies to items in the cart or only the paid products.",
     "ambiguity2": "Marketing Dept: \"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special.\". EXPLANATION: Who will be the person to get notified (all students or only students who turn on the option)? Can the person who cannot eat the ingredient of the meal filter the notification?",
-    "conflictSolution": "",
+    "conflictSolution": "CONFLICT: The chef wants to mark SOLD OUT immediately. However: IT Infrastructure Team: \"The cafeteria basement has terrible Wi-Fi. The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out. It should sync up once the connection is back.\"\nSOLUTION: The system allows the chef to mark SOLD OUT when the connection is lost, and will sync with the online system when connection is back. Or we can use LAN connection instead of WI-FI connection only. ",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
