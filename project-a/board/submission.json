@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:28:55.833Z",
+  "savedAt": "2026-11-28T07:24:50.932Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "f6afecb0-98b4-4dcc-aeba-307a04dea035",
+      "title": "US001: Drag-and-drop course scheduling",
+      "description": "As a Student, I want to drag and drop courses into a visual calendar, so that I can easily see if classes fit my weekly schedule.\nAcceptance Criteria:\n- Pass: Dragging a non-conflicting course onto the calendar adds it to the matching time slot.\n- Pass: Dragging a course that overlaps an existing class shows a time-conflict error and rejects the drop.\n- Fail: Overlapping classes are placed on the same slot without warning.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student A"
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"I spend 6 hours a day answering emails asking 'Can I take Course B if I have not done Course A?' The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" EXPLANATION: The person cannot tell what the system has to do with the \"stop them from even asking\". Beside, what special permission we give to the students, what they can do with that permission.",
     "ambiguity2": "\"The course catalog is ugly. I just want to drag and drop classes into a calendar to see if they fit. I want the app to warn me if I am choosing a class that starts at 8:00 AM because I will definitely oversleep.\". EXPLANATION: The person cannot tell what ugly means in this situation. What is the meaning of \"fit\" in the calendar? The case is making a roadmap builder, not an app that can \"warn\" when he/she chooses a class that starts at 8:00.",
