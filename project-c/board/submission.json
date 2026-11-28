@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:40:59.873Z",
+  "savedAt": "2026-11-28T07:41:52.764Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student C"
+    },
+    {
+      "id": "1655faa3-1da7-4b3f-8ac0-b9d4016197be",
+      "title": "US004: Instant Sold Out status toggle",
+      "description": "As a Chef (Staff), I want to mark a menu item as \"Sold Out\" immediately, so that students cannot keep ordering items we have run out of.\n\nAcceptance Criteria:\n- Pass: Toggling an item to \"Sold Out\" disables ordering on student apps within 2 seconds while online.\n- Pass: Attempting to check out a sold-out item in cart shows an unavailable error.\n- Fail: Students can still submit new orders for a \"Sold Out\" item.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student A"
     }
   ],
   "analysis": {
