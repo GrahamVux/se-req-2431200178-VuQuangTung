@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:24:50.932Z",
+  "savedAt": "2026-11-28T07:25:42.293Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -27,6 +27,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student A"
+    },
+    {
+      "id": "12475098-cd89-4026-bbaa-0ee900c0ad53",
+      "title": "US002: Automatic prerequisite check",
+      "description": "As a Student, I want the system to validate prerequisites when I add a course, so that I avoid choosing classes I am not eligible to take.\nAcceptance Criteria:\n- Pass: Adding Course B without completing Course A is blocked and displays the missing prerequisite.\n- Pass: Adding Course B after completing Course A succeeds.\n- Fail: Student can add Course B without completing Course A or having an override.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student B"
     }
   ],
   "analysis": {
