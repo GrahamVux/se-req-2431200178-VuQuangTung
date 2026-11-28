@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:11:12.113Z",
+  "savedAt": "2026-11-28T07:39:15.668Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "58bcc8bc-4e50-4b03-a423-48d4b87f81a1",
+      "title": "US001: Mobile food ordering on the go",
+      "description": "As a Student, I want to order cafeteria meals from my phone while walking from class, so that I can skip the 20-minute lunch line.\n\nAcceptance Criteria:\n- Pass: Student selects available items, confirms the order, and receives an order number with pickup status.\n- Pass: Submitted orders appear on the kitchen display screen automatically.\n- Fail: Confirmed order does not generate a confirmation or fails to reach the kitchen queue.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student A"
+    }
+  ],
   "analysis": {
     "ambiguity1": "Interview with Chef: \"I need to be able to mark an item as Sold Out instantly. Yesterday, people kept ordering the vegan wrap for 10 minutes after we ran out. It was a nightmare.\". EXPLANATION: We need a specific time of \"instantly\" (1 second, 2 seconds or 5 seconds). It is not clear whether the process applies to items in the cart or only the paid products.",
     "ambiguity2": "Marketing Dept: \"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special.\". EXPLANATION: Who will be the person to get notified (all students or only students who turn on the option)? Can the person who cannot eat the ingredient of the meal filter the notification?",
