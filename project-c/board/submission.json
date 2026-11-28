@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:40:12.398Z",
+  "savedAt": "2026-11-28T07:40:59.873Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student B"
+    },
+    {
+      "id": "6c0ea274-c926-4965-9788-36b1a70d64b5",
+      "title": "US003: Daily special push notifications at 11:30 AM",
+      "description": "As a Student, I want to receive a push notification at 11:30 AM for the daily special discount, so that I can order discounted lunch before the rush.\n\nAcceptance Criteria:\n- Pass: Opted-in students receive the discount notification at 11:30 AM; tapping opens the daily special.\n- Pass: Students who disabled notifications or whose allergen filter conflicts do not receive it.\n- Fail: Notification is sent to opted-out users or at the wrong time.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student C"
     }
   ],
   "analysis": {
