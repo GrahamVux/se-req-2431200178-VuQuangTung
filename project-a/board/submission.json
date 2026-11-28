@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:01:24.193Z",
+  "groups": [
+    {
+      "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "07b0b3f3-e2fd-430a-995e-d1bfba44904f",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"I spend 6 hours a day answering emails asking 'Can I take Course B if I have not done Course A?' The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" EXPLAINATION: The person cannot tell what the system has to do with the \"stop them from even asking\". Beside, what special permission we give to the students, what they can do with that permission.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
