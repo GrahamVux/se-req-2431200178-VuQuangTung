@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:39:15.668Z",
+  "savedAt": "2026-11-28T07:40:12.398Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -27,6 +27,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student A"
+    },
+    {
+      "id": "d93eb9b1-5087-4311-a8b0-8229cb774b9a",
+      "title": "US002: Strict allergen menu filtering",
+      "description": "As a Student with a nut allergy, I want to filter the menu with \"No Peanuts\", so that peanut-containing items are completely hidden from my screen.\n\nAcceptance Criteria:\n- Pass: Enabling \"No Peanuts\" hides all items tagged with peanuts (e.g., peanut butter cookie) from menu and search results.\n- Pass: Disabling the filter restores the full menu.\n- Fail: Any peanut-tagged item remains visible while \"No Peanuts\" is active.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student B"
     }
   ],
   "analysis": {
