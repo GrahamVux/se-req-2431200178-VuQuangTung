@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:33:28.709Z",
+  "savedAt": "2026-11-28T07:34:15.127Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student B"
+    },
+    {
+      "id": "115d5892-aaa9-48ca-8d8f-92c46b99b0a4",
+      "title": "US003: Fixed-price and auction item listing",
+      "description": "As a Student, I want to list items as either a fixed price or an auction, so that I can sell textbooks and furniture flexibly.\n\nAcceptance Criteria:\n- Pass: Seller can choose Fixed Price or Auction (with starting bid and end time) and publish the listing.\n- Pass: Bids below the current highest bid are rejected; bidding closes automatically at end time.\n- Fail: Auction accepts invalid bids or stays open past its end time.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student C"
     }
   ],
   "analysis": {
