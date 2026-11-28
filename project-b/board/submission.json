@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:50:45.007Z",
+  "savedAt": "2026-11-28T07:32:12.384Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "044ac251-e0bb-464d-9003-6abb5210a588",
+      "title": "US001: University .edu email registration",
+      "description": "As a Student, I want to register an account using my valid .edu email address, so that the marketplace remains exclusive to campus members.\n\nAcceptance Criteria:\n- Pass: Signing up with a valid .edu email sends a verification link and activates the account upon confirmation.\n- Pass: Signing up with a non-.edu email (e.g., @gmail.com) is rejected with an error message.\n- Fail: A non-.edu email user successfully creates an account.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student A"
+    }
+  ],
   "analysis": {
     "ambiguity1": "Interview with Campus Police: \"We are worried about safety. We want the app to suggest Safe Exchange Zones (like the library lobby) for all physical meetups. The app should force users to select a safe zone before they can chat.\" EXPLANATION: The Safe Exchange Zones need to be listed in detail instead of \"like the library lobby\". Who is the person to choose the safe zone, whether the meet up place can be changed during or after the talking.",
     "ambiguity2": "Survey Response (Senior Student): \"I want to sell my textbooks, but I hate typing in the ISBN and Title. Can I just scan the barcode with my phone camera? Also, I want to be able to auction items, not just set a fixed price.\". EXPLANATION: The case when the barcode is not working or damaged. The policies of the auction are not clear (When will it end? Minimum bid increment? The winner doesn't pay the money).",
