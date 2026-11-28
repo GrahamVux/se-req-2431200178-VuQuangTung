@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:36:49.794Z",
+  "savedAt": "2026-11-28T07:38:00.631Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Urgent",
       "owner": "Student C"
+    },
+    {
+      "id": "a936f442-3569-4e1b-9c46-4b4f3a6a1862",
+      "title": "NFR Epic 1: Security: Only people with a valid .edu email address can create an ac",
+      "description": "Security: Only people with a valid .edu email address can create an account.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0a6fab04-019e-41eb-a616-6f2e265b0478",
+      "title": "NFR Epic 2: Usability: The students do not need to type the ISBN and the title wit",
+      "description": "Usability: The students do not need to type the ISBN and the title with the scanning function, it helps to save time and avoid error while typing.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "789958ac-68f8-4930-901e-b4f5e937cde3",
+      "title": "NFR Epic 3: Safety: All in-person item exchanges must enforce campus physical safe",
+      "description": "Safety: All in-person item exchanges must enforce campus physical safety standards by requiring users to select from Campus Police-approved Safe Exchange Zones.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
