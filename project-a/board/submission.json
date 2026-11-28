@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:27:12.233Z",
+  "savedAt": "2026-11-28T07:27:59.526Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student C"
+    },
+    {
+      "id": "01dec820-f32d-48c7-a147-56fca6623029",
+      "title": "US005: Manual prerequisite override with audit log",
+      "description": "As an Academic Advisor (Staff), I want to manually override a prerequisite block for approved students, so that exceptions can be handled while maintaining audit records.\n\nAcceptance Criteria:\n- Pass: Advisor enters student ID, course, and reason; override succeeds and logs advisor ID, student ID, course, and timestamp.\n- Pass: Non-advisor users cannot access the override action.\n- Fail: Override succeeds without creating an audit log entry.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
+      "owner": "Student B"
     }
   ],
   "analysis": {
