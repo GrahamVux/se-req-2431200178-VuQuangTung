@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:35:34.936Z",
+  "savedAt": "2026-11-28T07:36:49.794Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student A"
+    },
+    {
+      "id": "f5a87808-630e-4b59-a004-0c79622e1468",
+      "title": "US005: Manage approved Safe Exchange Zones     Description:",
+      "description": "As a Campus Police Administrator, I want to add, edit, or deactivate Safe Exchange Zones, so that students only meet in currently verified safe areas.\n\nAcceptance Criteria:\n- Pass: Adding or updating a zone updates the student selection list immediately.\n- Pass: Deactivating a zone hides it from new chats; students cannot access this admin screen.\n- Fail: Unauthorized users modify zones or inactive zones remain selectable.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
+      "owner": "Student C"
     }
   ],
   "analysis": {
