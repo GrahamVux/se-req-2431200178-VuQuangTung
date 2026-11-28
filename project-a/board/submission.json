@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:22:56.838Z",
+  "savedAt": "2026-11-28T06:28:55.833Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"I spend 6 hours a day answering emails asking 'Can I take Course B if I have not done Course A?' The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" EXPLANATION: The person cannot tell what the system has to do with the \"stop them from even asking\". Beside, what special permission we give to the students, what they can do with that permission.",
     "ambiguity2": "\"The course catalog is ugly. I just want to drag and drop classes into a calendar to see if they fit. I want the app to warn me if I am choosing a class that starts at 8:00 AM because I will definitely oversleep.\". EXPLANATION: The person cannot tell what ugly means in this situation. What is the meaning of \"fit\" in the calendar? The case is making a roadmap builder, not an app that can \"warn\" when he/she chooses a class that starts at 8:00.",
     "conflictSolution": "THE CONFLICT: Feedback from Registrar: \"The system needs to link to the live database. If a class is full, the student should not be able to add it to their roadmap. But the Advising Head said they want students to be able to plan 4 years ahead, even if we do not know if the class is full yet. That sounds contradictory.\". SOLUTION: The system will connect to the live database and allow students to plan 4 years with the validation of the prerequisite to help students know what they need to learn. However, when the registering time is opened, the class capacity will be checked and the system will block students when the class is full. Then the students will be notified to adapt/change their study plans when they cannot register as their schedules.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security:  Under no circumstances should a student be able to see another student schedule. ",
+    "nfr2": "Auditability: The system must log every time an advisor manually overrides a prerequisite for audit purposes.\n",
+    "nfr3": "Usability: The course catalog and calendar planner must provide a clean, intuitive drag-and-drop interface so freshmen can build and review their schedules easily without confusion."
   }
 }
