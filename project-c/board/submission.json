@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:41:52.764Z",
+  "savedAt": "2026-11-28T07:42:44.973Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student A"
+    },
+    {
+      "id": "e7dc3815-1f27-4a9d-8773-dfd6ed63cf4f",
+      "title": "US005: Real-time kitchen display with offline resilience",
+      "description": "As a Cafeteria Manager (Staff), I want the kitchen screen to display incoming orders and stay functional offline for 10+ minutes, so that lunch service never stops during Wi-Fi drops.\n\nAcceptance Criteria:\n- Pass: New orders display automatically; during a 10-minute Wi-Fi outage, the screen stays responsive without crashing.\n- Pass: Once Wi-Fi returns, all queued updates sync automatically.\n- Fail: Screen crashes offline or loses status updates on reconnect.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student B"
     }
   ],
   "analysis": {
