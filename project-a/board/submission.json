@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:27:59.526Z",
+  "savedAt": "2026-11-28T07:28:55.785Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Urgent",
       "owner": "Student B"
+    },
+    {
+      "id": "3fa88233-5ef0-4da2-b54e-fabd2ec6c767",
+      "title": "NFR Epic 1: Security:  Under no circumstances should a student be able to see anot",
+      "description": "Security:  Under no circumstances should a student be able to see another student schedule.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "f57f4739-3f16-474e-9a44-74466a8c58a5",
+      "title": "NFR Epic 2: Auditability: The system must log every time an advisor manually overr",
+      "description": "Auditability: The system must log every time an advisor manually overrides a prerequisite for audit purposes.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4c245dd1-373e-41aa-bf6d-9c651b82a33c",
+      "title": "NFR Epic 3: Usability: The course catalog and calendar planner must provide a clea",
+      "description": "Usability: The course catalog and calendar planner must provide a clean, intuitive drag-and-drop interface so freshmen can build and review their schedules easily without confusion.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
