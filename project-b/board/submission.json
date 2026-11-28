@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:39:12.611Z",
+  "groups": [
+    {
+      "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "07b0b3f3-e2fd-430a-995e-d1bfba44904f",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Interview with Campus Police: \"We are worried about safety. We want the app to suggest Safe Exchange Zones (like the library lobby) for all physical meetups. The app should force users to select a safe zone before they can chat.\" EXPLANATION: The Safe Exchange Zones need to be listed in detail instead of \"like the library lobby\". Who is the person to choose the safe zone, whether the meet up place can be changed during or after the talking.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
