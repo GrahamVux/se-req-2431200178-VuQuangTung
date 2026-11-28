@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:32:12.384Z",
+  "savedAt": "2026-11-28T07:33:28.709Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -27,6 +27,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student A"
+    },
+    {
+      "id": "065c089b-1c6b-4ade-bd82-bf2440e1991b",
+      "title": "US002: ISBN barcode scanning for textbook listing",
+      "description": "As a Student, I want to scan my textbook barcode with my phone camera, so that the ISBN and title auto-fill without manual typing.\n\nAcceptance Criteria:\n- Pass: Scanning a valid ISBN barcode populates the ISBN and book title fields within 3 seconds.\n- Pass: If the barcode is unreadable or not found, the app prompts manual entry.\n- Fail: Scanning a valid barcode leaves fields blank or crashes the app.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student B"
     }
   ],
   "analysis": {
