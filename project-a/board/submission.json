@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:25:42.293Z",
+  "savedAt": "2026-11-28T07:26:27.840Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student B"
+    },
+    {
+      "id": "f8e3100e-8f44-402b-b654-60fb4cbe2439",
+      "title": "US003: 8:00 AM class warning",
+      "description": "As a Student, I want the app to warn me when I select a class starting at 8:00 AM, so that I do not accidentally register for early classes I might oversleep.\nAcceptance Criteria:\n- Pass: Selecting a class with an 8:00 AM start time displays a confirmation warning before adding it.\n- Pass: Selecting a class starting after 8:00 AM adds it with no early-class warning.\n- Fail: An 8:00 AM class is added silently with no alert.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
+      "owner": "Student C"
     }
   ],
   "analysis": {
