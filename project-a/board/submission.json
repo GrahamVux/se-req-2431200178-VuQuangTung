@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:01:24.193Z",
+  "savedAt": "2026-11-28T06:09:58.006Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"I spend 6 hours a day answering emails asking 'Can I take Course B if I have not done Course A?' The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" EXPLAINATION: The person cannot tell what the system has to do with the \"stop them from even asking\". Beside, what special permission we give to the students, what they can do with that permission.",
-    "ambiguity2": "",
+    "ambiguity2": "\"The course catalog is ugly. I just want to drag and drop classes into a calendar to see if they fit. I want the app to warn me if I am choosing a class that starts at 8:00 AM because I will definitely oversleep.\". EXPLAINATION: The person cannot tell what ugly means in this situation. What is the meaning of \"fit\" in the calendar? The case is making a roadmap builder, not an app that can \"warn\" when he/she chooses a class that starts at 8:00.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
