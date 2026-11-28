@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:26:27.840Z",
+  "savedAt": "2026-11-28T07:27:12.233Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Low",
+      "owner": "Student C"
+    },
+    {
+      "id": "bb63c409-72ff-429f-b5ea-762c199be18d",
+      "title": "US004: 4-year roadmap and live seat check",
+      "description": "As a Student, I want to plan future terms 4 years ahead while checking live seats for open terms, so that I can map graduation without registering for full classes.\nAcceptance Criteria:\n- Pass: Courses added to future terms save as Tentative without seat checks.\n- Pass: Adding a full class in an active registration term is blocked using live database data.\n- Fail: Full active-term classes can be added or future-term planning is blocked.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student C"
     }
   ],
