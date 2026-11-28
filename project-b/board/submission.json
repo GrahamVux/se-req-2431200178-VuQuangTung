@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:34:15.127Z",
+  "savedAt": "2026-11-28T07:35:34.936Z",
   "groups": [
     {
       "id": "abc48377-ec58-4609-b59c-ed9d8565b234",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student C"
+    },
+    {
+      "id": "89f6c4b3-c5b3-4696-9393-e79e562aac9a",
+      "title": "US004: Mandatory Safe Exchange Zone before chat",
+      "description": "As a Student, I want to select a Safe Exchange Zone before starting a chat, so that all physical meetups occur in safe campus locations.\n\nAcceptance Criteria:\n- Pass: Attempting to open chat without selecting a Safe Exchange Zone blocks messaging and prompts zone selection.\n- Pass: Selecting an approved zone (e.g., Library Lobby) unlocks the chat and pins the zone in the thread.\n- Fail: Users can send chat messages before choosing a Safe Exchange Zone.",
+      "groupId": "69dfdcf4-5bbd-4a8c-b79e-694b7504f935",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student A"
     }
   ],
   "analysis": {
